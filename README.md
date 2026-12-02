@@ -304,8 +304,7 @@ To handle over **140,000 hourly records** and train deep architectures, I utiliz
 ## 🤝 Professional Contact
 Specialized in **Data Science & Machine Learning** for critical infrastructure and power systems.
 
-**LinkedIn:** [Milton Rodolfo Valle Lora](https://www.linkedin.com/in/miltonvallelora/)  
-**YouTube:** [DataScienceByDoing](https://www.youtube.com/@DataScienceByDoing)
+**LinkedIn:** [Milton Rodolfo Valle Lora](https://www.linkedin.com/in/miltonvallelora/) 
 
 ---
 **Analyzed by: Milton R. Valle Lora** *March 2026*
