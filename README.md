@@ -27,6 +27,8 @@ This project delivers an advanced predictive framework to forecast $H_{sys}$ mar
 
 ## 📊 Strategic Visualizations & Technical Insights
 
+<br>
+
 ### 1. Model Tracking Fidelity
 The visualization below confirms the model's exceptional ability to "track" the daily inertia valleys caused by solar displacement during the **2026 validation period**.
 
@@ -34,12 +36,16 @@ The visualization below confirms the model's exceptional ability to "track" the 
 
 > **Finding:** The model exhibits high stability during transient morning ramps (06:00-09:00), where VRE penetration typically compromises synchronous mass.
 
+<br>
+
 ### 2. Feature Attribution (Interpretability)
 We moved beyond "black-box" modeling by analyzing the gain-based importance of each variable.
 
 ![XGBoost Feature Importance](./images/XGBoost_Feature_Importance.png)
 
 > **Finding:** **h_sys_equivalent_lag_1** accounts for **70.01%** of the predictive weight. This statistically validates the "Temporal Momentum" of the power grid.
+
+<br>
 
 ### 3. Global Benchmarking
 A comparative analysis of the three architectures explored during the project.
